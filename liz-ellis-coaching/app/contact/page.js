@@ -1,4 +1,5 @@
 import TetrisPiece from "@/components/TetrisPiece";
+import ContactForm from "./ContactForm";
 
 export const metadata = {
   title: "Contact — Liz Ellis Coaching",
@@ -22,56 +23,7 @@ export default function ContactPage() {
         within two business days.
       </p>
 
-      <form className="mt-12 space-y-6" action="#" method="POST">
-        <div>
-          <label htmlFor="name" className="block text-sm font-medium text-zinc-300">
-            Name
-          </label>
-          <input
-            id="name"
-            name="name"
-            type="text"
-            required
-            className="mt-2 w-full rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-white placeholder-zinc-600 outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500"
-            placeholder="Your name"
-          />
-        </div>
-
-        <div>
-          <label htmlFor="email" className="block text-sm font-medium text-zinc-300">
-            Email
-          </label>
-          <input
-            id="email"
-            name="email"
-            type="email"
-            required
-            className="mt-2 w-full rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-white placeholder-zinc-600 outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500"
-            placeholder="you@example.com"
-          />
-        </div>
-
-        <div>
-          <label htmlFor="message" className="block text-sm font-medium text-zinc-300">
-            Message
-          </label>
-          <textarea
-            id="message"
-            name="message"
-            rows={5}
-            required
-            className="mt-2 w-full rounded-lg border border-white/10 bg-white/5 px-4 py-3 text-white placeholder-zinc-600 outline-none focus:border-purple-500 focus:ring-1 focus:ring-purple-500"
-            placeholder="Tell me a bit about what you're looking for..."
-          />
-        </div>
-
-        <button
-          type="submit"
-          className="w-full rounded-full bg-purple-600 py-3 text-sm font-semibold text-white transition-colors hover:bg-purple-500"
-        >
-          Send Message
-        </button>
-      </form>
+      <ContactForm />
     </section>
   );
 }
